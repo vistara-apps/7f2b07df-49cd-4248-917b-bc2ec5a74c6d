@@ -1,0 +1,14 @@
+{
+  "name": "CryptoBetr",
+  "description": "CryptoBetr is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://7f2b07df-49cd-4248-917b-bc2ec5a74c6d.vercel.app",
+  "properties": {
+    "app": {
+      "name": "CryptoBetr",
+      "description": "CryptoBetr is a Base Mini App built with Zara.",
+      "url": "https://7f2b07df-49cd-4248-917b-bc2ec5a74c6d.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
